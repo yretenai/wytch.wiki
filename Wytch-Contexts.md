@@ -17,6 +17,6 @@ This page will describe the ActivityPub namespace contexts.
 | URI          | http://ns.wytch.space/ap/1.0#icon_decoration |
 | Label        | Avatar Decoration |
 | Description  | Describes an enum used to determine the decoration set used for an actor icon |
-| Comment      | Can be any literal but should be mapped to an enum such as `"FOX" | "CAT"` |
+| Comment      | Can be any literal but should be mapped to an enum such as `"FOX" \| "CAT"` |
 | Type of Term | Property |
-| Note         | inherits [misskey:isCat](https://misskey-hub.net/ns.html#iscat) as 'CAT' |
+| Note         | inherits [misskey:isCat](https://misskey-hub.net/ns.html#iscat) as `"CAT"` |
