@@ -4,7 +4,7 @@ This page will describe the ActivityPub namespace contexts.
 
 | Type        | List |
 | ----------- | ----------- |
-| Term        | [icon_decoration](#icon_decoration) [image_context](#image_context)
+| Term        | [icon_decoration](#icon_decoration)
 | Elements    | [3dspace](#3dspace) |
 | Classes     | [3DAsset](#3dasset) |
 
@@ -19,4 +19,4 @@ This page will describe the ActivityPub namespace contexts.
 | Description  | Describes an enum used to determine the decoration set used for an actor icon |
 | Comment      | Can be any literal but should be mapped to an enum such as `"FOX" | "CAT"` |
 | Type of Term | Property |
-| Note         | inherits [misskey:isCat](https://misskey-hub.net/ns.html#iscat) |
+| Note         | inherits [misskey:isCat](https://misskey-hub.net/ns.html#iscat) as 'CAT' |
