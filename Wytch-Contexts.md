@@ -4,63 +4,63 @@ This page will describe the ActivityPub namespace contexts.
 
 | Type        | List |
 | ----------- | ----------- |
-| Term        | [avatar_context](#avatar_context) [avatar_license](#avatar_license) [avatar_decoration](#avatar_decoration) [banner_context](#banner_context) [banner_license](#banner_license) [emoji_context](#emoji_context) [emoji_license](#emoji_license) |
+| Term        | [icon_context](#icon_context) [icon_license](#icon_license) [icon_decoration](#icon_decoration) [image_context](#image_context) [image_license](#image_license) [emoji_context](#emoji_context) [emoji_license](#emoji_license) |
 | Elements    | [3dspace](#3dspace) |
 | Classes     | [3DAsset](#3dasset) |
 
 ## Terms 
 
-### avatar_context
+### icon_context
 
-| Term Name:   | avatar_context |
+| Term Name:   | icon_context |
 | ------------ | ----------- |
-| URI          | http://ns.wytch.space/ap/1.0#avatar_context |
+| URI          | http://ns.wytch.space/ap/1.0#icon_context |
 | Label        | Avatar Context |
-| Description  | Context for the actor avatar, such as descriptive text |
+| Description  | Context for the actor icon, such as descriptive text |
 | Comment      | Avatar Context should primarily be used for accessibility features and data |
 | Type of Term | Property |
 | Note         | n/a |
 
-### avatar_license
+### icon_license
 
-| Term Name:   | avatar_license |
+| Term Name:   | icon_license |
 | ------------ | ----------- |
-| URI          | http://ns.wytch.space/ap/1.0#avatar_license |
+| URI          | http://ns.wytch.space/ap/1.0#icon_license |
 | Label        | Avatar License |
-| Description  | License for the actor avatar, such as copyright and/or artist information |
+| Description  | License for the actor icon, such as copyright and/or artist information |
 | Comment      | The value MAY be a Literal or a URI |
 | Type of Term | Property |
 | Note         | n/a |
 
-### avatar_decoration
+### icon_decoration
 
-| Term Name:   | avatar_decoration |
+| Term Name:   | icon_decoration |
 | ------------ | ----------- |
-| URI          | http://ns.wytch.space/ap/1.0#avatar_decoration |
+| URI          | http://ns.wytch.space/ap/1.0#icon_decoration |
 | Label        | Avatar Decoration |
-| Description  | Describes an enum used to determine the decoration set used for an actor avatar |
+| Description  | Describes an enum used to determine the decoration set used for an actor icon |
 | Comment      | Can be any literal but should be mapped to an enum such as `"FOX" | "CAT"` |
 | Type of Term | Property |
 | Note         | inherits [misskey:isCat](https://misskey-hub.net/ns.html#iscat) |
 
-### banner_context
+### image_context
 
-| Term Name:   | banner_context |
+| Term Name:   | image_context |
 | ------------ | ----------- |
-| URI          | http://ns.wytch.space/ap/1.0#banner_context |
+| URI          | http://ns.wytch.space/ap/1.0#image_context |
 | Label        | Banner Context |
-| Description  | Context for the actor banner, such as descriptive text |
+| Description  | Context for the actor image, such as descriptive text |
 | Comment      | Banner Context should primarily be used for accessibility features and data |
 | Type of Term | Property |
 | Note         | n/a |
 
-### banner_license
+### image_license
 
-| Term Name:   | banner_license |
+| Term Name:   | image_license |
 | ------------ | ----------- |
-| URI          | http://ns.wytch.space/ap/1.0#banner_license |
+| URI          | http://ns.wytch.space/ap/1.0#image_license |
 | Label        | Banner License |
-| Description  | License for the actor banner, such as copyright and/or artist information |
+| Description  | License for the actor image, such as copyright and/or artist information |
 | Comment      | The value MAY be a Literal or a URI |
 | Type of Term | Property |
 | Note         | n/a |
