@@ -6,7 +6,6 @@ This page will describe the ActivityPub namespace contexts.
 | ----------- | ----------- |
 | Term        | [icon_decoration](#icon_decoration)
 | Elements    | [3dspace](#3dspace) |
-| Classes     | [3DAsset](#3dasset) |
 
 ## Terms 
 
