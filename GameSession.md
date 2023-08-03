@@ -34,7 +34,7 @@ A LOBBY server MAY remember the outcome of an invite flow and short-circuit it o
 The CLIENT MUST request a new game session on the server-shared endpoint `wytch:world_lobby_interx`?
 or the per-game endpoint. The CLIENT MAY optionally provide an `authorization` term for passcode protected servers.
 
-`IRIHashedPasscodeScheme` is a passcode hashing scheme that hashes a session passcode with the expanded actor IRI and a timestamp as the salt. (`accountIri + # + published::unixMiliseconds`) The `published` timestamp MUST NOT be longer than 5 minutes older than the request. 
+`IRIHashedPasscodeScheme` is a passcode hashing scheme that hashes a session passcode using SHA1 with the expanded actor IRI and a timestamp as the salt. (`accountIri + # + published::unixMiliseconds`) The `published` timestamp MUST NOT be longer than 5 minutes older than the request. 
 
 ```json
 {
