@@ -6,28 +6,28 @@ V1: https://purl.org/wytchspace/ns/ap/1.0.jsonld
 
 | Type        | List |
 | ----------- | ----------- |
-| Term        | [icon_decoration](#icon_decoration), [text_transformation](#text_transformation) |
+| Term        | [iconDecoration](#iconDecoration), [textTransformation](#textTransformation) |
 | Classes     | [CatEarsDecoration](#CatEarsDecoration), [NyaaTextTransformation](#NyaaTextTransformation) |
 | Elements    | [3dspace](#3dspace) |
 
 ## Terms 
 
-### icon_decoration
+### iconDecoration
 
-| Term Name:   | icon_decoration |
+| Term Name:   | iconDecoration |
 | ------------ | ----------- |
-| URI          | https://purl.org/wytchspace/ns/ap/1.0#icon_decoration |
+| URI          | https://purl.org/wytchspace/ns/ap/1.0#iconDecoration|
 | Label        | Icon Decoration |
 | Description  | Describes an enum used to determine the decoration set used for an icon |
 | Comment      | Can be any literal but should be mapped to an enum such as `"CatEarsDecoration"` |
 | Type of Term | Property |
 | Note         | inherits [misskey:isCat](https://misskey-hub.net/ns.html#iscat) as `"CatEarsDecoration"` |
 
-### text_transformation
+### textTransformation
 
-| Term Name:   | text_transformation |
+| Term Name:   | textTransformation |
 | ------------ | ----------- |
-| URI          | https://purl.org/wytchspace/ns/ap/1.0#text_transformation |
+| URI          | https://purl.org/wytchspace/ns/ap/1.0#textTransformation |
 | Label        | Text Transformation |
 | Description  | Describes an enum used to determine the text transformation used on the content |
 | Comment      | Can be any literal but should be mapped to an enum such as `"NyaaTextTransformation"` |
