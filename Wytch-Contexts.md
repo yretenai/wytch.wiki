@@ -1,6 +1,6 @@
 This page will describe the ActivityPub namespace contexts.
 
-V1: https://raw.githubusercontent.com/yretenai/wytch/develop/context/1.0.jsonld
+V1: http://ns.wytch.space/ap/1.0.jsonld
 
 ## Index of Terms
 
