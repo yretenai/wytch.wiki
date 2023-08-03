@@ -1,6 +1,6 @@
 This page will describe the ActivityPub namespace contexts.
 
-V1: https://ns.wytch.space/ap/1.0.jsonld
+V1: https://purl.org/wytchspace/ns/ap/1.0.jsonld
 
 ## Index of Terms
 
@@ -16,7 +16,7 @@ V1: https://ns.wytch.space/ap/1.0.jsonld
 
 | Term Name:   | icon_decoration |
 | ------------ | ----------- |
-| URI          | https://ns.wytch.space/ap/1.0#icon_decoration |
+| URI          | https://purl.org/wytchspace/ns/ap/1.0#icon_decoration |
 | Label        | Icon Decoration |
 | Description  | Describes an enum used to determine the decoration set used for an icon |
 | Comment      | Can be any literal but should be mapped to an enum such as `"CatEarsDecoration"` |
@@ -27,7 +27,7 @@ V1: https://ns.wytch.space/ap/1.0.jsonld
 
 | Term Name:   | text_transformation |
 | ------------ | ----------- |
-| URI          | https://ns.wytch.space/ap/1.0#text_transformation |
+| URI          | https://purl.org/wytchspace/ns/ap/1.0#text_transformation |
 | Label        | Text Transformation |
 | Description  | Describes an enum used to determine the text transformation used on the content |
 | Comment      | Can be any literal but should be mapped to an enum such as `"NyaaTextTransformation"` |
