@@ -6,8 +6,8 @@ V1: https://purl.org/wytchspace/ns/ap/1.0.jsonld
 
 | Type         | List |
 | ------------ | ----------- |
-| Term         | [iconDecoration](#iconDecoration), [textTransformation](#textTransformation), [authorization](#authorization), [authorizationScheme](#authorizationScheme), [reason](#reason), [license](#license), [position](#textTransformation), [rotation](#rotation), [scale](#scale), [asset](#asset), [gltfOverride](#gltfOverride) |
-| Classes     | [IRIHashedPasscodeScheme](#IRIHashedPasscodeScheme), [OneTimeAccessTokenScheme](#OneTimeAccessTokenScheme), [PermanentAccessTokenScheme](#PermanentAccessTokenScheme), [WorldFullReason](#WorldFullReason), [NoAccessReason](#NoAccessReason), [InvalidAuthorizationReason](#InvalidAuthorizationReason), [TimeoutReason](#TimeoutReason), [CatEarsDecoration](#CatEarsDecoration), [NyaaTextTransformation](#NyaaTextTransformation),  |
+| Term         | [iconDecoration](#icondecoration), [textTransformation](#texttransformation), [authorization](#authorization), [authorizationscheme](#authorizationscheme), [reason](#reason), [license](#license), [position](#position), [rotation](#rotation), [scale](#scale), [asset](#asset), [gltfOverride](#gltfoverride) |
+| Classes     | [IRIHashedPasscodeScheme](#irihashedpasscodescheme), [OneTimeAccessTokenScheme](#onetimeaccesstokenscheme), [PermanentAccessTokenScheme](#permanentaccesstokenscheme), [WorldFullReason](#worldfullreason), [NoAccessReason](#noaccessreason), [InvalidAuthorizationReason](#invalidauthorizationreason), [TimeoutReason](#timeoutreason), [CatEarsDecoration](#catearsdecoration), [NyaaTextTransformation](#nyaatexttransformation),  |
 
 ## Terms 
 
