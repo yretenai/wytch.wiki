@@ -48,7 +48,6 @@ or the per-game endpoint. The CLIENT MAY optionally provide an `authorization` t
             "@id": "wytch:authorizationScheme",
             "@type": "@id",
         },
-        "IRIHashedPasscodeScheme": "wytch:IRIHashedPasscodeScheme",
         "GameSession": "wytch:GameSession"
     }],
     "type": "Join",
@@ -60,9 +59,9 @@ or the per-game endpoint. The CLIENT MAY optionally provide an `authorization` t
     "object": {
         "id": "https://ap.wytch.space/game/nekotown/session/1",
         "type": "GameSession",
-        "authorizationScheme": "IRIHashedPasscodeScheme",
+        "authorizationScheme": "wytch:IRIHashedPasscodeScheme",
         "authorization": "optional passcode",
-    }
+    },
     "published": "2023-08-03T01:00:00"
 }
 ```
@@ -86,8 +85,6 @@ IF the WORLD is PUBLIC, and the conditions are met an `Invite` response is immed
             "@id": "wytch:authorizationScheme",
             "@type": "@id",
         },
-        "OneTimeAccessTokenScheme": "wytch:OneTimeAccessTokenScheme",
-        "PermanentAccessTokenScheme": "wytch:PermanentAccessTokenScheme",
         "GameSession": "wytch:GameSession",
         "GameConnection": "wytch:GameConnection"
     }],
@@ -101,7 +98,7 @@ IF the WORLD is PUBLIC, and the conditions are met an `Invite` response is immed
     "object": {
         "id": "wss://gs.nekotown1.wytch.space/world",
         "type": "GameConnection",
-        "authorizationScheme": "OneTimeAccessTokenScheme",
+        "authorizationScheme": "wytch:OneTimeAccessTokenScheme",
         "authorization": "some single use token"
     },
     "origin": {
@@ -170,14 +167,10 @@ If any of the preconditions are not met, the return type MUST BE `Reject` NOT `T
         },
         "GameSession": "wytch:GameSession",
         "GameConnection": "wytch:GameConnection",
-        "WorldFullReason": "wytch:WorldFullReason",
-        "NoAccessReason": "wytch:NoAccessReason",
-        "InvalidAuthorizationReason": "wytch:InvalidAuthorizationReason",
-        "TimeoutReason": "wytch:TimeoutReason",
     }],
     "id": "https://ap.wytch.space/game/nekotown/invite/1",
     "summary": "Session is full",
-    "reason": "WorldFullReason",
+    "reason": "wytch:WorldFullReason",
     "type": "Reject",
     "actor": {
         "id": "https://ap.wytch.space/",
