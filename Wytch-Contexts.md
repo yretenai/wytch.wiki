@@ -59,7 +59,6 @@ V1: https://purl.org/wytchspace/ns/ap/1.0.jsonld
 | Label        | Reason |
 | Description  | Describes an enum used to determine what kind of reason is provided for a failure state (such as `Reject`) |
 | Comment      | Can be any literal but should be mapped to an enum such as `TimeoutReason` |
-| Note         | Is dependent on [authorization](#authorization) |
 
 ### license
 
