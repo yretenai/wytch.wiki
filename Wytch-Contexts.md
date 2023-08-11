@@ -125,9 +125,9 @@ V1: https://purl.org/wytchspace/ns/ap/1.0.jsonld
 | URI          | https://purl.org/wytchspace/ns/ap/1.0#IRIHashedPasscodeScheme |
 | Label        | IRI Hashed Passcode Scheme |
 | Description  | A simple one-time hashed passcode scheme. |
-| Predicate    | [authorizationScheme](#authorizationScheme) |
+| Predicate    | [authorizationScheme](#authorizationscheme) |
 | Comment      | The `published` timestamp is used as a salting value. |
-| Algorithm    | `SHA256(fullActorIri + "#" + published.unixMiliseconds)` |
+| Algorithm    | `SHA256(fullActorIri + "#" + published.unixMiliseconds + "#" + passcode)` |
 
 ### OneTimeAccessTokenScheme
 
@@ -136,7 +136,7 @@ V1: https://purl.org/wytchspace/ns/ap/1.0.jsonld
 | URI          | https://purl.org/wytchspace/ns/ap/1.0#OneTimeAccessTokenScheme |
 | Label        | One Time Access Token Scheme |
 | Description  | A token which expires after it has been used in one message. |
-| Predicate    | [authorizationScheme](#authorizationScheme) |
+| Predicate    | [authorizationScheme](#authorizationscheme) |
 | Comment      | The server which granted the token may expire it before use. |
 
 ### PermanentAccessTokenScheme
@@ -146,7 +146,7 @@ V1: https://purl.org/wytchspace/ns/ap/1.0.jsonld
 | URI          | https://purl.org/wytchspace/ns/ap/1.0#PermanentAccessTokenScheme |
 | Label        | Permanent Access Token Scheme |
 | Description  | A token which does not expires after use. |
-| Predicate    | [authorizationScheme](#authorizationScheme) |
+| Predicate    | [authorizationScheme](#authorizationscheme) |
 | Comment      | The server which granted the token may expire it at any point. |
 
 ### WorldFullReason
@@ -192,7 +192,7 @@ V1: https://purl.org/wytchspace/ns/ap/1.0.jsonld
 | URI          | https://purl.org/wytchspace/ns/ap/1.0#CatEarsDecoration |
 | Label        | Cat Ears Decoration |
 | Description  | Cat Ears are present on the icon. |
-| Predicate    | [iconDecoration](#iconDecoration) |
+| Predicate    | [iconDecoration](#icondecoration) |
 | Note         | inherits [misskey:isCat](https://misskey-hub.net/ns.html#iscat) |
 
 ### NyaaTextTransformation
@@ -202,6 +202,6 @@ V1: https://purl.org/wytchspace/ns/ap/1.0.jsonld
 | URI          | https://purl.org/wytchspace/ns/ap/1.0#NyaaTextTransformation |
 | Label        | Nyaa Text Transformation |
 | Description  | The text is transformed to appear to have "nya" text. |
-| Predicate    | [textTransformation](#textTransformation) |
+| Predicate    | [textTransformation](#texttransformation) |
 | Note         | inherits [misskey:isCat](https://misskey-hub.net/ns.html#iscat) |
 | Algorithm    | replace `na -> nya`, `no -> nyo`, `morning -> mornyan`, `everyone -> everynyan` and equivalent localized variants. |
