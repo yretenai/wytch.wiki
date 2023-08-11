@@ -7,7 +7,7 @@ V1: https://purl.org/wytchspace/ns/ap/1.0.jsonld
 | Type         | List |
 | ------------ | ----------- |
 | Term         | [iconDecoration](#icondecoration), [textTransformation](#texttransformation), [authorization](#authorization), [authorizationscheme](#authorizationscheme), [reason](#reason), [license](#license), [position](#position), [rotation](#rotation), [scale](#scale), [asset](#asset), [gltfOverride](#gltfoverride) |
-| Classes     | [IRIHashedPasscodeScheme](#irihashedpasscodescheme), [OneTimeAccessTokenScheme](#onetimeaccesstokenscheme), [PermanentAccessTokenScheme](#permanentaccesstokenscheme), [WorldFullReason](#worldfullreason), [NoAccessReason](#noaccessreason), [InvalidAuthorizationReason](#invalidauthorizationreason), [TimeoutReason](#timeoutreason), [CatEarsDecoration](#catearsdecoration), [NyaaTextTransformation](#nyaatexttransformation),  |
+| Enums        | [IRIHashedPasscodeScheme](#irihashedpasscodescheme), [OneTimeAccessTokenScheme](#onetimeaccesstokenscheme), [PermanentAccessTokenScheme](#permanentaccesstokenscheme), [WorldFullReason](#worldfullreason), [NoAccessReason](#noaccessreason), [InvalidAuthorizationReason](#invalidauthorizationreason), [TimeoutReason](#timeoutreason), [CatEarsDecoration](#catearsdecoration), [NyaaTextTransformation](#nyaatexttransformation),  |
 
 ## Terms 
 
@@ -116,7 +116,7 @@ V1: https://purl.org/wytchspace/ns/ap/1.0.jsonld
 | Description  | An overlayable graph on top of the glTF document. |
 | Comment      | This can be any valid json object. |
 
-## Classes
+## Enums
 
 ### IRIHashedPasscodeScheme
 
@@ -205,3 +205,15 @@ V1: https://purl.org/wytchspace/ns/ap/1.0.jsonld
 | Predicate    | [textTransformation](#texttransformation) |
 | Note         | inherits [misskey:isCat](https://misskey-hub.net/ns.html#iscat) |
 | Algorithm    | replace `na -> nya`, `no -> nyo`, `morning -> mornyan`, `everyone -> everynyan` and equivalent localized variants. |
+
+## Classes
+
+TODO
+
+### PersonalSpace
+
+### RenderableAsset
+
+### GameSession
+
+### GameConnection
