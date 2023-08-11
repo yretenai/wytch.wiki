@@ -11,7 +11,7 @@
 
 ## Initial Negotiation
 
-**The entire flow must have `https://w3id.org/security#RsaSignature2017` digests.**
+**The `Join` request or an invitation `Accept` request MUST have a valid `https://w3id.org/security#RsaSignature2017` digest.**
 
 There are two routes for a CLIENT to join a WORLD server by sending a `Join` request to it.
 
@@ -34,7 +34,10 @@ A LOBBY server MAY remember the outcome of an invite flow and short-circuit it o
 The CLIENT MUST request a new game session on the server-shared endpoint `wytch:world_lobby_interx`?
 or the per-game endpoint. The CLIENT MAY optionally provide an `authorization` term for passcode protected servers.
 
-`IRIHashedPasscodeScheme` is a passcode hashing scheme that hashes a session passcode with the expanded actor IRI and a timestamp as the salt. (`accountIri + # + published::unixMiliseconds`) The `published` timestamp MUST NOT be longer than 5 minutes older than the request. 
+`IRIHashedPasscodeScheme` is a passcode hashing scheme that hashes a session passcode using SHA1 with the expanded actor IRI and a timestamp as the salt. (`accountIri + # + published::unixMiliseconds`) The `published` timestamp MUST NOT be longer than 5 minutes older than the request. 
+
+The CLIENT MUST provide have a valid `https://w3id.org/security#RsaSignature2017` digest.
+
 
 ```json
 {
@@ -254,7 +257,8 @@ object as the target, but instead the session.
 }
 ```
 
-The CLIENT MUST submit a normative `Accept` (below) or `Reject` (above) response to game lobby as if it was a public lobby.
+The CLIENT MUST submit a normative `Accept` (below) or `Reject` (above) response to game lobby as if it was a public lobby. 
+The CLIENT MUST provide have a valid `https://w3id.org/security#RsaSignature2017` digest.
 
 ```json
 {
