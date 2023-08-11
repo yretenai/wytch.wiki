@@ -204,4 +204,4 @@ V1: https://purl.org/wytchspace/ns/ap/1.0.jsonld
 | Description  | The text is transformed to appear to have "nya" text. |
 | Predicate    | [textTransformation](#textTransformation) |
 | Note         | inherits [misskey:isCat](https://misskey-hub.net/ns.html#iscat) |
-| Algorithm    | replace `na -> nya`, `morning -> mornyan`, `everyone -> everynyan` and equivalent localized variants. |
+| Algorithm    | replace `na -> nya`, `na -> nyo`, `morning -> mornyan`, `everyone -> everynyan` and equivalent localized variants. |
